@@ -1,0 +1,19 @@
+.anim {
+    width: 150px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: aqua;
+    animation: text-anime 5s ease 2s 3;
+    padding: 100px;
+    margin: 200px auto;
+}
+@keyframes text-anime {
+    from {
+        background-color: aqua;
+        transform: scale(1);
+    }
+    to {
+        background-color: blanchedalmond;
+        transform: scale(2);
+    }
+}
