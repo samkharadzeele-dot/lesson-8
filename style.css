@@ -1,3 +1,47 @@
+
+.card-wrapper {
+    max-width: 1000px;
+    height: fit-content;
+    background-color: blueviolet;
+    border: 2px solid srgb  153;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28;
+}
+.card-item {
+    width: 400px;
+    height: 150px;
+    border-radius: 300px; 
+    background-color: azure;
+    border: 3px chartreuse;
+}
+    
+    @media (max-width: 768px;){
+     .card-wrapper {
+     flex-direction: column;
+     background-color: aquamarine;
+     gap: 10px;
+     }
+    }
+    @media (max-width: 565px;){
+    .card-wrapper {
+        flex-direction: row;
+        background-color: aliceblue;
+        gap: 6px;
+    }
+    }
+    .card {
+        text-decoration: none;
+        box-sizing: border-box;
+        margin: 0 auto;
+        width: 250px;
+        height: 180px;
+        color: #000000;
+        padding: 65px;
+        border-radius: 100px;
+        gap: 45px;
+    }
 .anim {
     width: 150px;
     height: 100px;
@@ -6,14 +50,38 @@
     animation: text-anime 5s ease 2s 3;
     padding: 100px;
     margin: 200px auto;
+    display: flex;
 }
 @keyframes text-anime {
     from {
-        background-color: aqua;
+        background-color: antiquewhite;
         transform: scale(1);
+        margin: 150px auto;
     }
     to {
         background-color: blanchedalmond;
         transform: scale(2);
     }
+}
+.card-rel {
+    width: 400px;
+    height: 400px;
+    background-color: bisque;
+    border-radius: 20px;
+    position: relative;
+}
+.card child {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(50% 40%);
+    z-index: 2;
+    background-color: bisque;
+    width: 180px;
+    height: 25px;
+    color: blue;
+}
+.text {
+    font-size: 16px;
+    color: blanchedalmond;
 }
